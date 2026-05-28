@@ -3714,6 +3714,46 @@ export function SettingsPanel({
                                                                                         })}
                                                                                 </div>
                                                                         </div>
+                                                                        {/* Shape picker */}
+                                                                        <div className="flex flex-col gap-1">
+                                                                                <div className="text-[9px] text-muted-foreground/60 uppercase tracking-widest">Shape</div>
+                                                                                <div className="grid grid-cols-3 gap-1.5">
+                                                                                        {([
+                                                                                                { label: "Circle", radius: 160, icon: (
+                                                                                                        <svg width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="currentColor" /></svg>
+                                                                                                )},
+                                                                                                { label: "Rounded", radius: 20, icon: (
+                                                                                                        <svg width="22" height="22" viewBox="0 0 22 22"><rect x="3" y="3" width="16" height="16" rx="5" fill="currentColor" /></svg>
+                                                                                                )},
+                                                                                                { label: "Square", radius: 0, icon: (
+                                                                                                        <svg width="22" height="22" viewBox="0 0 22 22"><rect x="3" y="3" width="16" height="16" rx="1" fill="currentColor" /></svg>
+                                                                                                )},
+                                                                                        ] as const).map(({ label, radius, icon }) => {
+                                                                                                const currentRadius = webcam?.cornerRadius ?? DEFAULT_WEBCAM_CORNER_RADIUS;
+                                                                                                const isActive =
+                                                                                                        label === "Circle" ? currentRadius >= 120 :
+                                                                                                        label === "Rounded" ? currentRadius >= 10 && currentRadius < 120 :
+                                                                                                        currentRadius < 10;
+                                                                                                return (
+                                                                                                        <button
+                                                                                                                key={label}
+                                                                                                                type="button"
+                                                                                                                title={label}
+                                                                                                                onClick={() => updateWebcam({ cornerRadius: radius })}
+                                                                                                                className={cn(
+                                                                                                                        "flex flex-col items-center justify-center gap-1 rounded-md border py-2 text-[9px] font-medium transition-all",
+                                                                                                                        isActive
+                                                                                                                                ? "border-[#a0673a] bg-[#a0673a]/20 text-[#c8906a]"
+                                                                                                                                : "border-foreground/10 bg-foreground/5 text-muted-foreground hover:border-foreground/20 hover:bg-foreground/10",
+                                                                                                                )}
+                                                                                                        >
+                                                                                                                {icon}
+                                                                                                                {label}
+                                                                                                        </button>
+                                                                                                );
+                                                                                        })}
+                                                                                </div>
+                                                                        </div>
                                                                         {/* Flip Horizontal */}
                                                                         <button
                                                                                 type="button"
