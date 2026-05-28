@@ -180,10 +180,10 @@
 }
 :global(:root:not(.dark)) .glassGreen:hover {
 	background: linear-gradient(180deg, #bfdbfe 0%, #c8906a 100%);
-	border-color: #3b82f6;
+	border-color: #a0673a;
 }
 :global(:root:not(.dark)) .glassGreen.selected {
-	background: linear-gradient(180deg, #dbb08a 0%, #3b82f6 100%);
+	background: linear-gradient(180deg, #dbb08a 0%, #a0673a 100%);
 	border-color: #a0673a;
 	box-shadow: inset 0 0 0 1.5px #a0673a;
 }
@@ -250,10 +250,10 @@
 }
 :global(:root:not(.dark)) .glassCyan:hover {
 	background: linear-gradient(180deg, #bfdbfe 0%, #c8906a 100%);
-	border-color: #3b82f6;
+	border-color: #a0673a;
 }
 :global(:root:not(.dark)) .glassCyan.selected {
-	background: linear-gradient(180deg, #dbb08a 0%, #3b82f6 100%);
+	background: linear-gradient(180deg, #dbb08a 0%, #a0673a 100%);
 	border-color: #a0673a;
 	box-shadow: inset 0 0 0 1.5px #a0673a;
 }

@@ -121,9 +121,9 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 	return (
 		<div
 			className="relative min-h-full w-full overflow-y-auto text-white"
-			style={{ background: "linear-gradient(135deg, #05050f 0%, #0a0a2e 50%, #05050f 100%)" }}
+			style={{ background: "#080604" }}
 		>
-			{/* Ambient glow blobs */}
+			{/* Ambient glow blobs — warm brown only */}
 			<div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
 				<div style={{
 					position: "absolute", top: "-20%", left: "10%",
@@ -134,7 +134,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 				<div style={{
 					position: "absolute", bottom: "10%", right: "5%",
 					width: 500, height: 500, borderRadius: "50%",
-					background: "radial-gradient(circle, rgba(59,130,246,0.12) 0%, transparent 70%)",
+					background: "radial-gradient(circle, rgba(138,85,48,0.10) 0%, transparent 70%)",
 					filter: "blur(60px)",
 				}} />
 				<div style={{
@@ -148,7 +148,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 
 			{/* NAV */}
 			<nav className="sticky top-0 z-50 flex items-center justify-between px-8 py-4" style={{
-				background: "rgba(5,5,20,0.7)",
+				background: "rgba(8,6,4,0.8)",
 				backdropFilter: "blur(16px)",
 				borderBottom: "1px solid rgba(255,255,255,0.06)",
 			}}>
@@ -182,17 +182,17 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 			<section className="relative flex flex-col items-center justify-center px-6 pt-24 pb-16 text-center">
 				<div className="mb-5 inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-medium" style={{
 					background: "rgba(160,103,58,0.12)",
-					borderColor: "rgba(59,130,246,0.3)",
+					borderColor: "rgba(160,103,58,0.35)",
 					color: "#dbb08a",
 				}}>
-					<span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-pulse" />
+					<span className="h-1.5 w-1.5 rounded-full animate-pulse" style={{ background: "#c8906a" }} />
 					Open-source · Fully local · No account needed
 				</div>
 
 				<h1 className="max-w-3xl text-5xl sm:text-6xl font-extrabold tracking-tight leading-tight mb-6">
 					Screen recordings that{" "}
 					<span style={{
-						background: "linear-gradient(90deg, #c8906a 0%, #3b82f6 50%, #a0673a 100%)",
+						background: "linear-gradient(90deg, #c8906a 0%, #e8b882 50%, #a0673a 100%)",
 						WebkitBackgroundClip: "text",
 						WebkitTextFillColor: "transparent",
 						backgroundClip: "text",
@@ -239,18 +239,18 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 				{/* Hero mockup */}
 				<div className="relative mt-16 w-full max-w-4xl mx-auto rounded-2xl overflow-hidden" style={{
 					border: "1px solid rgba(255,255,255,0.08)",
-					background: "rgba(255,255,255,0.03)",
+					background: "rgba(255,255,255,0.02)",
 					backdropFilter: "blur(12px)",
-					boxShadow: "0 40px 80px rgba(0,0,0,0.6), 0 0 0 1px rgba(160,103,58,0.15)",
+					boxShadow: "0 40px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(160,103,58,0.15)",
 				}}>
 					{/* Fake editor chrome */}
-					<div className="flex items-center gap-2 px-4 py-3" style={{ borderBottom: "1px solid rgba(255,255,255,0.06)", background: "rgba(0,0,0,0.3)" }}>
+					<div className="flex items-center gap-2 px-4 py-3" style={{ borderBottom: "1px solid rgba(255,255,255,0.06)", background: "rgba(0,0,0,0.4)" }}>
 						<span className="h-3 w-3 rounded-full" style={{ background: "#ef4444" }} />
 						<span className="h-3 w-3 rounded-full" style={{ background: "#f59e0b" }} />
 						<span className="h-3 w-3 rounded-full" style={{ background: "#22c55e" }} />
 						<span className="mx-auto text-xs text-white/30 font-medium">demo.recordly — Recordly Editor</span>
 					</div>
-					<div className="flex items-center justify-center" style={{ height: 220, background: "linear-gradient(135deg, #0a0a1a, #0f172a)" }}>
+					<div className="flex items-center justify-center" style={{ height: 220, background: "#0d0a07" }}>
 						<div className="text-center">
 							<div className="flex items-center justify-center gap-3 mb-3">
 								<img src="/app-icons/recordly-128.png" alt="" className="h-10 w-10 rounded-xl opacity-80" />
@@ -260,7 +260,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 						</div>
 					</div>
 					{/* Fake timeline */}
-					<div className="px-4 py-3" style={{ background: "rgba(0,0,0,0.4)", borderTop: "1px solid rgba(255,255,255,0.05)" }}>
+					<div className="px-4 py-3" style={{ background: "rgba(0,0,0,0.5)", borderTop: "1px solid rgba(255,255,255,0.05)" }}>
 						<div className="flex items-center gap-3 mb-2">
 							<div className="h-6 w-6 rounded flex items-center justify-center" style={{ background: "rgba(160,103,58,0.3)" }}>
 								<svg width="10" height="10" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3" /></svg>
@@ -272,8 +272,8 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 						</div>
 						<div className="h-7 rounded-lg w-full" style={{ background: "rgba(160,103,58,0.2)", border: "1px solid rgba(160,103,58,0.3)" }}>
 							<div className="flex items-center h-full px-3 gap-2">
-								<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="rgba(147,197,253,0.6)" strokeWidth="2"><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /></svg>
-								<span className="text-xs text-blue-300/50">Clip</span>
+								<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="rgba(200,144,106,0.6)" strokeWidth="2"><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /></svg>
+								<span className="text-xs" style={{ color: "rgba(200,144,106,0.5)" }}>Clip</span>
 							</div>
 						</div>
 					</div>
@@ -292,8 +292,8 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 							key={f.title}
 							className="rounded-2xl p-6 flex flex-col gap-4 transition-all hover:-translate-y-0.5 hover:shadow-lg"
 							style={{
-								background: "rgba(255,255,255,0.04)",
-								border: "1px solid rgba(255,255,255,0.08)",
+								background: "rgba(255,255,255,0.03)",
+								border: "1px solid rgba(255,255,255,0.07)",
 								backdropFilter: "blur(12px)",
 							}}
 						>
@@ -317,21 +317,18 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 						<h2 className="text-3xl sm:text-4xl font-bold tracking-tight">From raw recording to polished video<br />in minutes</h2>
 					</div>
 					<div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
-						{STEPS.map((s, i) => (
+						{STEPS.map((s) => (
 							<div key={s.num} className="flex flex-col items-center text-center gap-4">
 								<div
 									className="flex h-16 w-16 items-center justify-center rounded-2xl text-2xl font-black"
 									style={{
-										background: "linear-gradient(135deg, rgba(160,103,58,0.3), rgba(29,78,216,0.15))",
-										border: "1px solid rgba(59,130,246,0.3)",
+										background: "linear-gradient(135deg, rgba(160,103,58,0.25), rgba(100,60,25,0.15))",
+										border: "1px solid rgba(160,103,58,0.35)",
 										color: "#c8906a",
 									}}
 								>
 									{s.num}
 								</div>
-								{i < STEPS.length - 1 && (
-									<div className="hidden sm:block absolute" style={{ /* connector done via grid gap */ }} />
-								)}
 								<div>
 									<h3 className="font-semibold text-base mb-2">{s.title}</h3>
 									<p className="text-sm text-white/50 leading-relaxed">{s.desc}</p>
@@ -361,10 +358,8 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 					onDragLeave={onDragLeave}
 					className="relative flex w-full cursor-pointer flex-col items-center justify-center gap-6 rounded-2xl px-8 py-16 transition-all duration-200 select-none"
 					style={{
-						background: dragging
-							? "rgba(160,103,58,0.15)"
-							: "rgba(255,255,255,0.03)",
-						border: `2px dashed ${dragging ? "rgba(59,130,246,0.7)" : "rgba(255,255,255,0.12)"}`,
+						background: dragging ? "rgba(160,103,58,0.15)" : "rgba(255,255,255,0.02)",
+						border: `2px dashed ${dragging ? "rgba(160,103,58,0.7)" : "rgba(255,255,255,0.12)"}`,
 						backdropFilter: "blur(16px)",
 						boxShadow: dragging ? "0 0 40px rgba(160,103,58,0.25) inset" : undefined,
 						transform: dragging ? "scale(1.01)" : undefined,
@@ -374,7 +369,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 						className="flex h-20 w-20 items-center justify-center rounded-2xl"
 						style={{
 							background: dragging ? "rgba(160,103,58,0.3)" : "rgba(160,103,58,0.15)",
-							border: "1px solid rgba(59,130,246,0.25)",
+							border: "1px solid rgba(160,103,58,0.3)",
 							color: "#c8906a",
 							transition: "all 0.2s",
 						}}
@@ -417,7 +412,8 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 					<button
 						type="button"
 						onClick={onTryDemo}
-						className="text-blue-400 hover:text-blue-300 transition-colors underline underline-offset-2"
+						className="transition-colors underline underline-offset-2"
+						style={{ color: "#c8906a" }}
 					>
 						Try the demo clip
 					</button>
