@@ -128,7 +128,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 				<div style={{
 					position: "absolute", top: "-20%", left: "10%",
 					width: 600, height: 600, borderRadius: "50%",
-					background: "radial-gradient(circle, rgba(37,99,235,0.18) 0%, transparent 70%)",
+					background: "radial-gradient(circle, rgba(160,103,58,0.18) 0%, transparent 70%)",
 					filter: "blur(40px)",
 				}} />
 				<div style={{
@@ -141,7 +141,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 					position: "absolute", top: "40%", left: "50%",
 					width: 700, height: 400, borderRadius: "50%",
 					transform: "translateX(-50%)",
-					background: "radial-gradient(ellipse, rgba(37,99,235,0.08) 0%, transparent 70%)",
+					background: "radial-gradient(ellipse, rgba(160,103,58,0.08) 0%, transparent 70%)",
 					filter: "blur(50px)",
 				}} />
 			</div>
@@ -172,7 +172,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 					type="button"
 					onClick={scrollToUpload}
 					className="rounded-lg px-4 py-2 text-sm font-semibold text-white transition-all hover:opacity-90 active:scale-95"
-					style={{ background: "linear-gradient(135deg, #2563eb, #1d4ed8)" }}
+					style={{ background: "linear-gradient(135deg, #a0673a, #8a5530)" }}
 				>
 					Open Editor
 				</button>
@@ -181,9 +181,9 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 			{/* HERO */}
 			<section className="relative flex flex-col items-center justify-center px-6 pt-24 pb-16 text-center">
 				<div className="mb-5 inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-medium" style={{
-					background: "rgba(37,99,235,0.12)",
+					background: "rgba(160,103,58,0.12)",
 					borderColor: "rgba(59,130,246,0.3)",
-					color: "#93c5fd",
+					color: "#dbb08a",
 				}}>
 					<span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-pulse" />
 					Open-source · Fully local · No account needed
@@ -192,7 +192,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 				<h1 className="max-w-3xl text-5xl sm:text-6xl font-extrabold tracking-tight leading-tight mb-6">
 					Screen recordings that{" "}
 					<span style={{
-						background: "linear-gradient(90deg, #60a5fa 0%, #3b82f6 50%, #2563eb 100%)",
+						background: "linear-gradient(90deg, #c8906a 0%, #3b82f6 50%, #a0673a 100%)",
 						WebkitBackgroundClip: "text",
 						WebkitTextFillColor: "transparent",
 						backgroundClip: "text",
@@ -212,8 +212,8 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 						onClick={scrollToUpload}
 						className="flex items-center gap-2 rounded-xl px-8 py-3.5 text-base font-bold text-white shadow-2xl transition-all hover:opacity-90 active:scale-95"
 						style={{
-							background: "linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%)",
-							boxShadow: "0 0 40px rgba(37,99,235,0.4)",
+							background: "linear-gradient(135deg, #a0673a 0%, #8a5530 100%)",
+							boxShadow: "0 0 40px rgba(160,103,58,0.4)",
 						}}
 					>
 						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -241,7 +241,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 					border: "1px solid rgba(255,255,255,0.08)",
 					background: "rgba(255,255,255,0.03)",
 					backdropFilter: "blur(12px)",
-					boxShadow: "0 40px 80px rgba(0,0,0,0.6), 0 0 0 1px rgba(37,99,235,0.15)",
+					boxShadow: "0 40px 80px rgba(0,0,0,0.6), 0 0 0 1px rgba(160,103,58,0.15)",
 				}}>
 					{/* Fake editor chrome */}
 					<div className="flex items-center gap-2 px-4 py-3" style={{ borderBottom: "1px solid rgba(255,255,255,0.06)", background: "rgba(0,0,0,0.3)" }}>
@@ -262,15 +262,15 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 					{/* Fake timeline */}
 					<div className="px-4 py-3" style={{ background: "rgba(0,0,0,0.4)", borderTop: "1px solid rgba(255,255,255,0.05)" }}>
 						<div className="flex items-center gap-3 mb-2">
-							<div className="h-6 w-6 rounded flex items-center justify-center" style={{ background: "rgba(37,99,235,0.3)" }}>
+							<div className="h-6 w-6 rounded flex items-center justify-center" style={{ background: "rgba(160,103,58,0.3)" }}>
 								<svg width="10" height="10" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3" /></svg>
 							</div>
 							<div className="h-1.5 flex-1 rounded-full overflow-hidden" style={{ background: "rgba(255,255,255,0.08)" }}>
-								<div className="h-full w-1/3 rounded-full" style={{ background: "linear-gradient(90deg, #2563eb, #60a5fa)" }} />
+								<div className="h-full w-1/3 rounded-full" style={{ background: "linear-gradient(90deg, #a0673a, #c8906a)" }} />
 							</div>
 							<span className="text-xs text-white/30">0:00 / 0:05</span>
 						</div>
-						<div className="h-7 rounded-lg w-full" style={{ background: "rgba(37,99,235,0.2)", border: "1px solid rgba(37,99,235,0.3)" }}>
+						<div className="h-7 rounded-lg w-full" style={{ background: "rgba(160,103,58,0.2)", border: "1px solid rgba(160,103,58,0.3)" }}>
 							<div className="flex items-center h-full px-3 gap-2">
 								<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="rgba(147,197,253,0.6)" strokeWidth="2"><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /></svg>
 								<span className="text-xs text-blue-300/50">Clip</span>
@@ -283,7 +283,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 			{/* FEATURES */}
 			<section id="features" className="px-6 py-20 max-w-6xl mx-auto">
 				<div className="text-center mb-14">
-					<p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: "#60a5fa" }}>Features</p>
+					<p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: "#c8906a" }}>Features</p>
 					<h2 className="text-3xl sm:text-4xl font-bold tracking-tight">Everything you need to ship<br />polished recordings</h2>
 				</div>
 				<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -297,7 +297,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 								backdropFilter: "blur(12px)",
 							}}
 						>
-							<div className="flex h-11 w-11 items-center justify-center rounded-xl" style={{ background: "rgba(37,99,235,0.2)", color: "#60a5fa" }}>
+							<div className="flex h-11 w-11 items-center justify-center rounded-xl" style={{ background: "rgba(160,103,58,0.2)", color: "#c8906a" }}>
 								{f.icon}
 							</div>
 							<div>
@@ -310,10 +310,10 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 			</section>
 
 			{/* HOW IT WORKS */}
-			<section id="how-it-works" className="px-6 py-20" style={{ background: "rgba(37,99,235,0.04)" }}>
+			<section id="how-it-works" className="px-6 py-20" style={{ background: "rgba(160,103,58,0.04)" }}>
 				<div className="max-w-4xl mx-auto">
 					<div className="text-center mb-14">
-						<p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: "#60a5fa" }}>How it works</p>
+						<p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: "#c8906a" }}>How it works</p>
 						<h2 className="text-3xl sm:text-4xl font-bold tracking-tight">From raw recording to polished video<br />in minutes</h2>
 					</div>
 					<div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
@@ -322,9 +322,9 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 								<div
 									className="flex h-16 w-16 items-center justify-center rounded-2xl text-2xl font-black"
 									style={{
-										background: "linear-gradient(135deg, rgba(37,99,235,0.3), rgba(29,78,216,0.15))",
+										background: "linear-gradient(135deg, rgba(160,103,58,0.3), rgba(29,78,216,0.15))",
 										border: "1px solid rgba(59,130,246,0.3)",
-										color: "#60a5fa",
+										color: "#c8906a",
 									}}
 								>
 									{s.num}
@@ -345,7 +345,7 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 			{/* UPLOAD SECTION */}
 			<section className="px-6 py-20 max-w-3xl mx-auto" ref={uploadRef as React.RefObject<HTMLDivElement>}>
 				<div className="text-center mb-10">
-					<p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: "#60a5fa" }}>Get started</p>
+					<p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: "#c8906a" }}>Get started</p>
 					<h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Ready to try it?</h2>
 					<p className="text-white/50 text-base">Drop your video below — no account, no upload, 100% local.</p>
 				</div>
@@ -362,20 +362,20 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 					className="relative flex w-full cursor-pointer flex-col items-center justify-center gap-6 rounded-2xl px-8 py-16 transition-all duration-200 select-none"
 					style={{
 						background: dragging
-							? "rgba(37,99,235,0.15)"
+							? "rgba(160,103,58,0.15)"
 							: "rgba(255,255,255,0.03)",
 						border: `2px dashed ${dragging ? "rgba(59,130,246,0.7)" : "rgba(255,255,255,0.12)"}`,
 						backdropFilter: "blur(16px)",
-						boxShadow: dragging ? "0 0 40px rgba(37,99,235,0.25) inset" : undefined,
+						boxShadow: dragging ? "0 0 40px rgba(160,103,58,0.25) inset" : undefined,
 						transform: dragging ? "scale(1.01)" : undefined,
 					}}
 				>
 					<div
 						className="flex h-20 w-20 items-center justify-center rounded-2xl"
 						style={{
-							background: dragging ? "rgba(37,99,235,0.3)" : "rgba(37,99,235,0.15)",
+							background: dragging ? "rgba(160,103,58,0.3)" : "rgba(160,103,58,0.15)",
 							border: "1px solid rgba(59,130,246,0.25)",
-							color: "#60a5fa",
+							color: "#c8906a",
 							transition: "all 0.2s",
 						}}
 					>
@@ -400,8 +400,8 @@ export function BrowserHome({ onVideoReady, onTryDemo }: BrowserHomeProps) {
 						onClick={(e) => { e.stopPropagation(); inputRef.current?.click(); }}
 						className="rounded-xl px-8 py-3 text-base font-bold text-white shadow-2xl transition-all hover:opacity-90 active:scale-95"
 						style={{
-							background: "linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%)",
-							boxShadow: "0 0 30px rgba(37,99,235,0.4)",
+							background: "linear-gradient(135deg, #a0673a 0%, #8a5530 100%)",
+							boxShadow: "0 0 30px rgba(160,103,58,0.4)",
 						}}
 					>
 						Choose File

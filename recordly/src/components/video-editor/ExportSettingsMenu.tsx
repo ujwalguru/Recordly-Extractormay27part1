@@ -95,14 +95,14 @@ export function ExportSettingsMenu({
 								className={cn(
 									"relative flex-1 overflow-hidden rounded-xl border py-2 text-xs font-medium transition-colors",
 									isActive
-										? "border-[#2563EB]/50 text-[#2563EB] dark:text-white"
+										? "border-[#a0673a]/50 text-[#a0673a] dark:text-white"
 										: "border-foreground/10 bg-foreground/5 text-muted-foreground hover:bg-foreground/10 hover:text-foreground",
 								)}
 							>
 								{isActive ? (
 									<motion.span
 										layoutId="header-export-format-pill"
-										className="absolute inset-0 rounded-xl bg-[#2563EB]/10"
+										className="absolute inset-0 rounded-xl bg-[#a0673a]/10"
 										transition={{ type: "spring", stiffness: 380, damping: 32 }}
 									/>
 								) : null}
@@ -437,7 +437,7 @@ export function ExportSettingsMenu({
 							<Switch
 								checked={gifLoop}
 								onCheckedChange={onGifLoopChange}
-								className="scale-75 data-[state=checked]:bg-[#2563EB]"
+								className="scale-75 data-[state=checked]:bg-[#a0673a]"
 							/>
 						</div>
 					</div>
@@ -448,7 +448,7 @@ export function ExportSettingsMenu({
 				type="button"
 				size="lg"
 				onClick={onExport}
-				className="h-11 w-full gap-2 rounded-lg bg-[#2563EB] text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#2563EB]/90"
+				className="h-11 w-full gap-2 rounded-lg bg-[#a0673a] text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#a0673a]/90"
 			>
 				<Download className="h-4 w-4" />
 				{tSettings("export.exportVideo", undefined, {

@@ -8,8 +8,8 @@
 	--launch-text-muted: #475569; /* Slate 600 */
 	--launch-label: #64748b; /* Slate 500 - increased contrast */
 	--launch-hover: rgba(0, 0, 0, 0.045);
-	--launch-selected: rgba(37, 99, 235, 0.12); /* Blue 600 at 12% */
-	--launch-accent: #2563eb; /* Blue 600 */
+	--launch-selected: rgba(160, 103, 58, 0.12); /* Blue 600 at 12% */
+	--launch-accent: #a0673a; /* Blue 600 */
 	--launch-accent-soft: #f1f5f9; /* Slate 100 */
 	--launch-popover-blur: 40px;
 	--launch-popover-saturate: 200%;

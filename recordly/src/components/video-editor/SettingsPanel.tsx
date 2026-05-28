@@ -264,7 +264,7 @@ function ExtensionSettingsSection({
 									);
 									forceUpdate((n) => n + 1);
 								}}
-								className="data-[state=checked]:bg-[#2563EB] scale-75"
+								className="data-[state=checked]:bg-[#a0673a] scale-75"
 							/>
 						</div>
 					);
@@ -416,7 +416,7 @@ function MotionPresetCards({
 								"rounded-xl border px-3 py-3 text-left transition-all",
 								"border-foreground/10 bg-foreground/[0.03] hover:border-foreground/20 hover:bg-foreground/[0.06]",
 								isActive &&
-									"border-[#2563EB]/70 bg-[#2563EB]/12 shadow-[inset_0_0_0_1px_rgba(37,99,235,0.15)]",
+									"border-[#a0673a]/70 bg-[#a0673a]/12 shadow-[inset_0_0_0_1px_rgba(160,103,58,0.15)]",
 							)}
 						>
 							<div className="flex items-start gap-3">
@@ -424,7 +424,7 @@ function MotionPresetCards({
 									className={cn(
 										"mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-foreground/10 bg-black/10 text-muted-foreground",
 										isActive &&
-											"border-[#2563EB]/30 bg-[#2563EB]/10 text-[#75A6FF]",
+											"border-[#a0673a]/30 bg-[#a0673a]/10 text-[#75A6FF]",
 									)}
 								>
 									<Icon className="h-4 w-4" />
@@ -1101,7 +1101,7 @@ export function SettingsPanel({
 		"#FF5722",
 		"#8BC34A",
 		"#FFC107",
-		"#2563EB",
+		"#a0673a",
 		"#000000",
 		"#607D8B",
 		"#795548",
@@ -1402,7 +1402,7 @@ export function SettingsPanel({
 		cn(
 			"group relative aspect-square w-full overflow-hidden rounded-[10px] border bg-editor-bg transition-colors duration-150",
 			isSelected
-				? "border-[#2563EB] bg-foreground/[0.08]"
+				? "border-[#a0673a] bg-foreground/[0.08]"
 				: "border-foreground/10 bg-foreground/[0.045] hover:border-foreground/20 hover:bg-foreground/[0.07]",
 		);
 
@@ -1711,7 +1711,7 @@ export function SettingsPanel({
 					<button
 						type="button"
 						onClick={resetBackgroundSection}
-						className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+						className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 					>
 						{t("common.actions.reset", "Reset")}
 					</button>
@@ -1751,7 +1751,7 @@ export function SettingsPanel({
 									{isActive ? (
 										<motion.span
 											layoutId="background-picker-pill"
-											className="absolute inset-0 rounded-lg bg-[#2563EB]"
+											className="absolute inset-0 rounded-lg bg-[#a0673a]"
 											transition={{
 												type: "spring",
 												stiffness: 420,
@@ -1796,7 +1796,7 @@ export function SettingsPanel({
 									<Button
 										onClick={() => fileInputRef.current?.click()}
 										variant="outline"
-										className="w-full gap-2 bg-foreground/5 text-foreground border-foreground/10 hover:bg-[#2563EB] hover:text-white hover:border-[#2563EB] transition-all h-7 text-[10px]"
+										className="w-full gap-2 bg-foreground/5 text-foreground border-foreground/10 hover:bg-[#a0673a] hover:text-white hover:border-[#a0673a] transition-all h-7 text-[10px]"
 									>
 										<Upload className="w-3 h-3" />
 										{tSettings("background.uploadCustom")}
@@ -1854,7 +1854,7 @@ export function SettingsPanel({
 									<Button
 										onClick={handleVideoUpload}
 										variant="outline"
-										className="w-full gap-2 bg-foreground/5 text-foreground border-foreground/10 hover:bg-[#2563EB] hover:text-white hover:border-[#2563EB] transition-all h-7 text-[10px]"
+										className="w-full gap-2 bg-foreground/5 text-foreground border-foreground/10 hover:bg-[#a0673a] hover:text-white hover:border-[#a0673a] transition-all h-7 text-[10px]"
 									>
 										<Upload className="w-3 h-3" />
 										{tSettings("background.uploadCustomVideo", "Upload Video")}
@@ -2038,7 +2038,7 @@ export function SettingsPanel({
 					style={{ scrollbarGutter: "stable" }}
 				>
 					<div className="mb-4 flex items-center gap-2">
-						<Palette className="w-4 h-4 text-[#2563EB]" />
+						<Palette className="w-4 h-4 text-[#a0673a]" />
 						<span className="text-sm font-medium text-foreground">
 							{tSettings("background.title")}
 						</span>
@@ -2056,7 +2056,7 @@ export function SettingsPanel({
 				<button
 					type="button"
 					onClick={resetFrameSection}
-					className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+					className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 				>
 					{t("common.actions.reset", "Reset")}
 				</button>
@@ -2091,7 +2091,7 @@ export function SettingsPanel({
 							type="button"
 							onClick={togglePaddingLink}
 							aria-pressed={padding.linked === false}
-							className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+							className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 							title={
 								padding.linked === false
 									? tSettings(
@@ -2176,7 +2176,7 @@ export function SettingsPanel({
 					<Switch
 						checked={removeBackgroundEnabled}
 						onCheckedChange={handleRemoveBackgroundToggle}
-						className="data-[state=checked]:bg-[#2563EB] scale-75"
+						className="data-[state=checked]:bg-[#a0673a] scale-75"
 					/>
 				</div>
 				{/* Frame Picker */}
@@ -2188,7 +2188,7 @@ export function SettingsPanel({
 								<button
 									type="button"
 									onClick={() => onFrameChange?.(null)}
-									className="text-[9px] text-[#2563EB] hover:opacity-80"
+									className="text-[9px] text-[#a0673a] hover:opacity-80"
 								>
 									Remove
 								</button>
@@ -2205,7 +2205,7 @@ export function SettingsPanel({
 										className={cn(
 											"flex flex-col items-center gap-1 p-1.5 rounded-lg border transition-all text-center",
 											isSelected
-												? "border-[#2563EB]/50 bg-[#2563EB]/10 ring-1 ring-[#2563EB]/30"
+												? "border-[#a0673a]/50 bg-[#a0673a]/10 ring-1 ring-[#a0673a]/30"
 												: "border-foreground/[0.06] bg-white/[0.02] hover:bg-foreground/[0.05]",
 										)}
 									>
@@ -2238,7 +2238,7 @@ export function SettingsPanel({
 					<button
 						type="button"
 						onClick={resetCropSection}
-						className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+						className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 					>
 						{t("common.actions.reset", "Reset")}
 					</button>
@@ -2301,7 +2301,7 @@ export function SettingsPanel({
 					<button
 						type="button"
 						onClick={() => onAutoCaptionSettingsChange?.(DEFAULT_AUTO_CAPTION_SETTINGS)}
-						className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+						className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 					>
 						{t("common.actions.reset", "Reset")}
 					</button>
@@ -2311,7 +2311,7 @@ export function SettingsPanel({
 					<Switch
 						checked={autoCaptionSettings.enabled}
 						onCheckedChange={(enabled) => updateAutoCaptionSettings({ enabled })}
-						className="data-[state=checked]:bg-[#2563EB] scale-75"
+						className="data-[state=checked]:bg-[#a0673a] scale-75"
 					/>
 				</div>
 			</div>
@@ -2371,7 +2371,7 @@ export function SettingsPanel({
 							<Button
 								type="button"
 								onClick={onDownloadWhisperSmallModel}
-								className="h-10 w-full rounded-xl bg-[#2563EB] px-4 text-sm font-medium text-white hover:bg-[#2563EB]/90"
+								className="h-10 w-full rounded-xl bg-[#a0673a] px-4 text-sm font-medium text-white hover:bg-[#a0673a]/90"
 							>
 								{tSettings("captions.downloadModel", "Download Model")}
 							</Button>
@@ -2392,7 +2392,7 @@ export function SettingsPanel({
 						type="button"
 						onClick={onGenerateAutoCaptions}
 						disabled={isGeneratingCaptions || !whisperModelPath}
-						className="h-10 w-full rounded-xl bg-[#2563EB] px-4 text-sm font-medium text-white hover:bg-[#2563EB]/90 disabled:opacity-60"
+						className="h-10 w-full rounded-xl bg-[#a0673a] px-4 text-sm font-medium text-white hover:bg-[#a0673a]/90 disabled:opacity-60"
 					>
 						{isGeneratingCaptions
 							? tSettings("captions.generating", "Generating...")
@@ -2601,7 +2601,7 @@ export function SettingsPanel({
 						<Switch
 							checked={autoApplyFreshRecordingAutoZooms}
 							onCheckedChange={onAutoApplyFreshRecordingAutoZoomsChange}
-							className="data-[state=checked]:bg-[#2563EB] scale-75"
+							className="data-[state=checked]:bg-[#a0673a] scale-75"
 						/>
 					</div>
 					<div className="flex items-center justify-between gap-3 rounded-lg bg-foreground/[0.03] px-2.5 py-2">
@@ -2619,7 +2619,7 @@ export function SettingsPanel({
 						<Switch
 							checked={connectZooms}
 							onCheckedChange={onConnectZoomsChange}
-							className="data-[state=checked]:bg-[#2563EB] scale-75"
+							className="data-[state=checked]:bg-[#a0673a] scale-75"
 						/>
 					</div>
 				</section>
@@ -2642,7 +2642,7 @@ export function SettingsPanel({
 				</section>
 
 				{showDevMotionControls ? (
-					<section className="flex flex-col gap-2 rounded-xl border border-[#2563EB]/15 bg-[#2563EB]/5 p-3">
+					<section className="flex flex-col gap-2 rounded-xl border border-[#a0673a]/15 bg-[#a0673a]/5 p-3">
 						<div className="flex items-center justify-between gap-3">
 							<div>
 								<SectionLabel>
@@ -2655,7 +2655,7 @@ export function SettingsPanel({
 									)}
 								</div>
 							</div>
-							<span className="rounded-full bg-[#2563EB]/10 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider text-[#2563EB]">
+							<span className="rounded-full bg-[#a0673a]/10 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider text-[#a0673a]">
 								DEV
 							</span>
 						</div>
@@ -2686,7 +2686,7 @@ export function SettingsPanel({
 									variant="outline"
 									size="sm"
 									onClick={() => onOpenNativeCaptureUnavailableModal?.()}
-									className="h-8 shrink-0 border-[#2563EB]/20 bg-[#2563EB]/10 text-[#2563EB] hover:bg-[#2563EB]/15"
+									className="h-8 shrink-0 border-[#a0673a]/20 bg-[#a0673a]/10 text-[#a0673a] hover:bg-[#a0673a]/15"
 								>
 									{tSettings("effects.openNativeCaptureWarning", "Open warning")}
 								</Button>
@@ -2935,7 +2935,7 @@ export function SettingsPanel({
 						<div className="flex items-center justify-between gap-3">
 							<SectionLabel>{tSettings("sections.zoom", "Zoom")}</SectionLabel>
 							{selectedZoomDepth && (
-								<span className="rounded-full bg-[#2563EB]/10 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider text-[#2563EB]">
+								<span className="rounded-full bg-[#a0673a]/10 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider text-[#a0673a]">
 									{
 										ZOOM_DEPTH_OPTIONS.find(
 											(o) => o.depth === selectedZoomDepth,
@@ -2952,7 +2952,7 @@ export function SettingsPanel({
 									className={cn(
 										"flex-1 rounded-md px-3 py-1.5 text-xs font-medium transition-all",
 										selectedZoomMode === "auto"
-											? "bg-[#2563EB] text-white shadow-sm"
+											? "bg-[#a0673a] text-white shadow-sm"
 											: "text-muted-foreground hover:text-foreground",
 									)}
 								>
@@ -2964,7 +2964,7 @@ export function SettingsPanel({
 									className={cn(
 										"flex-1 rounded-md px-3 py-1.5 text-xs font-medium transition-all",
 										selectedZoomMode === "manual"
-											? "bg-[#2563EB] text-white shadow-sm"
+											? "bg-[#a0673a] text-white shadow-sm"
 											: "text-muted-foreground hover:text-foreground",
 									)}
 								>
@@ -2994,7 +2994,7 @@ export function SettingsPanel({
 										className={cn(
 											"h-auto w-full rounded-lg border px-1 py-2 text-center shadow-sm transition-all duration-200 ease-out cursor-pointer",
 											isActive
-												? "border-[#2563EB] bg-[#2563EB] text-white"
+												? "border-[#a0673a] bg-[#a0673a] text-white"
 												: "border-foreground/5 bg-foreground/5 text-muted-foreground hover:bg-foreground/10 hover:border-foreground/10 hover:text-foreground",
 										)}
 									>
@@ -3013,7 +3013,7 @@ export function SettingsPanel({
 					<button
 						type="button"
 						onClick={resetZoomSection}
-						className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+						className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 					>
 						{t("common.actions.reset", "Reset")}
 					</button>
@@ -3025,7 +3025,7 @@ export function SettingsPanel({
 					<Switch
 						checked={zoomClassicMode}
 						onCheckedChange={(v) => onZoomClassicModeChange?.(v)}
-						className="data-[state=checked]:bg-[#2563EB] scale-75"
+						className="data-[state=checked]:bg-[#a0673a] scale-75"
 					/>
 				</div>
 				{!zoomClassicMode && (
@@ -3079,7 +3079,7 @@ export function SettingsPanel({
 							onAudioVolumeChange?.(1);
 							onAudioNormalizeChange?.(false);
 						}}
-						className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+						className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 					>
 						{t("common.actions.reset", "Reset")}
 					</button>
@@ -3102,7 +3102,7 @@ export function SettingsPanel({
 						<Switch
 							checked={Boolean(selectedAudioNormalize)}
 							onCheckedChange={(v) => onAudioNormalizeChange?.(v)}
-							className="data-[state=checked]:bg-[#2563EB] scale-75"
+							className="data-[state=checked]:bg-[#a0673a] scale-75"
 						/>
 					</div>
 				</section>
@@ -3218,7 +3218,7 @@ export function SettingsPanel({
 													onSourceAudioTrackVolumeChange?.(track.id, 1);
 													onSourceAudioTrackNormalizeChange?.(track.id, false);
 												}}
-												className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+												className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 											>
 												{t("common.actions.reset", "Reset")}
 											</button>
@@ -3284,7 +3284,7 @@ export function SettingsPanel({
 								<button
 									type="button"
 									onClick={resetCursorSection}
-									className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+									className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 								>
 									{t("common.actions.reset", "Reset")}
 								</button>
@@ -3295,7 +3295,7 @@ export function SettingsPanel({
 									<Switch
 										checked={showCursor}
 										onCheckedChange={onShowCursorChange}
-										className="data-[state=checked]:bg-[#2563EB] scale-75"
+										className="data-[state=checked]:bg-[#a0673a] scale-75"
 									/>
 								</label>
 								<label className="flex items-center gap-1.5 text-[10px] text-muted-foreground">
@@ -3303,7 +3303,7 @@ export function SettingsPanel({
 									<Switch
 										checked={loopCursor}
 										onCheckedChange={onLoopCursorChange}
-										className="data-[state=checked]:bg-[#2563EB] scale-75"
+										className="data-[state=checked]:bg-[#a0673a] scale-75"
 									/>
 								</label>
 							</div>
@@ -3329,7 +3329,7 @@ export function SettingsPanel({
 											aria-label={option.label}
 											className={cn(
 												"group aspect-square h-auto min-w-0 rounded-[10px] border border-foreground/10 bg-foreground/[0.03] p-3 text-left text-foreground shadow-none transition-all hover:border-foreground/20 hover:bg-foreground/[0.06]",
-												"data-[state=on]:border-[#2563EB]/70 data-[state=on]:bg-[#2563EB]/12 data-[state=on]:text-foreground",
+												"data-[state=on]:border-[#a0673a]/70 data-[state=on]:bg-[#a0673a]/12 data-[state=on]:text-foreground",
 											)}
 										>
 											<div className="flex h-full flex-col items-center justify-between gap-3">
@@ -3430,7 +3430,7 @@ export function SettingsPanel({
 							<button
 								type="button"
 								onClick={resetWebcamSection}
-								className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+								className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 							>
 								{t("common.actions.reset", "Reset")}
 							</button>
@@ -3443,7 +3443,7 @@ export function SettingsPanel({
 								<Switch
 									checked={webcam?.enabled ?? false}
 									onCheckedChange={(enabled) => updateWebcam({ enabled })}
-									className="data-[state=checked]:bg-[#2563EB] scale-75"
+									className="data-[state=checked]:bg-[#a0673a] scale-75"
 								/>
 							</div>
 							<div className="flex items-center justify-between rounded-lg bg-foreground/[0.03] px-2.5 py-1.5">
@@ -3453,7 +3453,7 @@ export function SettingsPanel({
 								<Switch
 									checked={webcam?.reactToZoom ?? DEFAULT_WEBCAM_REACT_TO_ZOOM}
 									onCheckedChange={(reactToZoom) => updateWebcam({ reactToZoom })}
-									className="data-[state=checked]:bg-[#2563EB] scale-75"
+									className="data-[state=checked]:bg-[#a0673a] scale-75"
 								/>
 							</div>
 							<div className="flex items-center justify-between rounded-lg bg-foreground/[0.03] px-2.5 py-1.5">
@@ -3463,7 +3463,7 @@ export function SettingsPanel({
 								<Switch
 									checked={webcam?.mirror ?? true}
 									onCheckedChange={(mirror) => updateWebcam({ mirror })}
-									className="data-[state=checked]:bg-[#2563EB] scale-75"
+									className="data-[state=checked]:bg-[#a0673a] scale-75"
 								/>
 							</div>
 							<SliderControl
@@ -3487,7 +3487,7 @@ export function SettingsPanel({
 										onClick={() =>
 											updateWebcam({ cropRegion: DEFAULT_CROP_REGION })
 										}
-										className="text-[10px] text-[#2563EB] transition-opacity hover:opacity-80"
+										className="text-[10px] text-[#a0673a] transition-opacity hover:opacity-80"
 									>
 										{t("common.actions.reset", "Reset")}
 									</button>
@@ -3519,7 +3519,7 @@ export function SettingsPanel({
 												className={cn(
 													"h-8 rounded-lg border px-0 text-sm font-semibold transition-all",
 													isActive
-														? "border-[#2563EB] bg-[#2563EB] text-white"
+														? "border-[#a0673a] bg-[#a0673a] text-white"
 														: "border-foreground/10 bg-foreground/5 text-muted-foreground hover:border-foreground/20 hover:bg-foreground/10",
 												)}
 											>
@@ -3542,7 +3542,7 @@ export function SettingsPanel({
 												checked ? "custom" : DEFAULT_WEBCAM_POSITION_PRESET,
 											)
 										}
-										className="data-[state=checked]:bg-[#2563EB] scale-75"
+										className="data-[state=checked]:bg-[#a0673a] scale-75"
 									/>
 								</div>
 							</div>

@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext.tsx";
 import "./index.css";
 
 document.documentElement.dataset.platform = /mac/i.test(navigator.platform) ? "macos" : "other";
+document.documentElement.classList.add("dark");
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
         <React.StrictMode>
