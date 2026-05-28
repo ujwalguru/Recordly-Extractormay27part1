@@ -70,6 +70,7 @@ import type {
         ZoomMode,
         ZoomMotionBlurTuning,
         ZoomTransitionEasing,
+        ZoomRegion3DEffect,
 } from "./types";
 import {
         DEFAULT_AUTO_CAPTION_SETTINGS,
@@ -92,6 +93,7 @@ import {
         DEFAULT_ZOOM_IN_DURATION_MS,
         DEFAULT_ZOOM_MOTION_BLUR_TUNING,
         DEFAULT_ZOOM_OUT_DURATION_MS,
+        DEFAULT_ZOOM_3D_EFFECT,
 } from "./types";
 import { fromCursorSwaySliderValue, toCursorSwaySliderValue } from "./videoPlayback/cursorSway";
 import { isZeroPadding } from "./videoPlayback/layoutUtils";
@@ -457,6 +459,8 @@ interface SettingsPanelProps {
         selectedZoomMode?: ZoomMode | null;
         onZoomModeChange?: (mode: ZoomMode) => void;
         onZoomDelete?: (id: string) => void;
+        selectedZoom3d?: ZoomRegion3DEffect | null;
+        onZoom3dChange?: (effect3d: ZoomRegion3DEffect) => void;
         selectedClipId?: string | null;
         selectedClipSpeed?: number | null;
         selectedClipMuted?: boolean | null;
@@ -860,6 +864,8 @@ export function SettingsPanel({
         selectedZoomMode,
         onZoomModeChange,
         onZoomDelete,
+        selectedZoom3d,
+        onZoom3dChange,
         selectedClipId,
         selectedClipSpeed,
         selectedClipMuted,
@@ -3004,6 +3010,69 @@ export function SettingsPanel({
                                                                         </Button>
                                                                 );
                                                         })}
+                                                </div>
+                                                {/* 3D Effect */}
+                                                <div className="rounded-lg border border-foreground/[0.07] bg-foreground/[0.03] px-2.5 py-2 flex flex-col gap-2">
+                                                        <div className="flex items-center justify-between">
+                                                                <div>
+                                                                        <div className="text-[10px] font-semibold text-foreground/80">3D Effect</div>
+                                                                        <div className="text-[9px] text-muted-foreground/60">Perspective tilt with depth</div>
+                                                                </div>
+                                                                <Switch
+                                                                        checked={selectedZoom3d?.enabled ?? false}
+                                                                        onCheckedChange={(enabled) =>
+                                                                                onZoom3dChange?.({ ...DEFAULT_ZOOM_3D_EFFECT, ...selectedZoom3d, enabled })
+                                                                        }
+                                                                        className="data-[state=checked]:bg-[#a0673a] scale-75"
+                                                                />
+                                                        </div>
+                                                        {selectedZoom3d?.enabled && (
+                                                                <>
+                                                                        <SliderControl
+                                                                                label="Intensity"
+                                                                                value={(selectedZoom3d?.intensity ?? DEFAULT_ZOOM_3D_EFFECT.intensity) * 100}
+                                                                                defaultValue={DEFAULT_ZOOM_3D_EFFECT.intensity * 100}
+                                                                                min={0}
+                                                                                max={100}
+                                                                                step={1}
+                                                                                onChange={(v) =>
+                                                                                        onZoom3dChange?.({ ...DEFAULT_ZOOM_3D_EFFECT, ...selectedZoom3d, intensity: v / 100 })
+                                                                                }
+                                                                                formatValue={(v) => `${Math.round(v)}%`}
+                                                                                parseInput={(text) => parseFloat(text.replace(/%$/, ""))}
+                                                                        />
+                                                                        <div>
+                                                                                <div className="text-[9px] text-muted-foreground/60 mb-1.5">Tilt direction</div>
+                                                                                <div
+                                                                                        className="relative mx-auto h-24 w-full rounded-lg border border-foreground/10 bg-foreground/5 cursor-crosshair overflow-hidden"
+                                                                                        onClick={(e) => {
+                                                                                                const rect = e.currentTarget.getBoundingClientRect();
+                                                                                                const x = Math.round(((e.clientX - rect.left) / rect.width * 2 - 1) * 10) / 10;
+                                                                                                const y = Math.round(((e.clientY - rect.top) / rect.height * 2 - 1) * 10) / 10;
+                                                                                                onZoom3dChange?.({ ...DEFAULT_ZOOM_3D_EFFECT, ...selectedZoom3d, tiltX: x, tiltY: y });
+                                                                                        }}
+                                                                                >
+                                                                                        {/* crosshairs */}
+                                                                                        <div className="absolute inset-0 flex items-center pointer-events-none">
+                                                                                                <div className="h-px w-full bg-foreground/10" />
+                                                                                        </div>
+                                                                                        <div className="absolute inset-0 flex justify-center pointer-events-none">
+                                                                                                <div className="w-px h-full bg-foreground/10" />
+                                                                                        </div>
+                                                                                        {/* Tilt dot */}
+                                                                                        <div
+                                                                                                className="absolute h-3.5 w-3.5 rounded-full border-2 border-white/80 -translate-x-1/2 -translate-y-1/2 pointer-events-none shadow-lg"
+                                                                                                style={{
+                                                                                                        background: "#a0673a",
+                                                                                                        left: `${((selectedZoom3d?.tiltX ?? DEFAULT_ZOOM_3D_EFFECT.tiltX) + 1) / 2 * 100}%`,
+                                                                                                        top: `${((selectedZoom3d?.tiltY ?? DEFAULT_ZOOM_3D_EFFECT.tiltY) + 1) / 2 * 100}%`,
+                                                                                                }}
+                                                                                        />
+                                                                                        <div className="absolute bottom-1 right-2 text-[8px] text-foreground/25 pointer-events-none">Click to set direction</div>
+                                                                                </div>
+                                                                        </div>
+                                                                </>
+                                                        )}
                                                 </div>
                                                 <div className="h-px bg-foreground/[0.06] my-1" />
                                         </>
